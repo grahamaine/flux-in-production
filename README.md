@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/brand/flux-key-art.jpg" alt="FLUX In Production — RTL TV Series key art" width="100%"></p>
+<p align="center"><img src="assets/brand/mukisa-key-art.jpg" alt="MUKISA — From Dreams… To Stardom" width="100%"></p>
 
-# FLUX: In Production — TV Series with RTL
+# MUKISA — From Dreams… To Stardom
 
-**MUKISA — From Dreams… To Stardom.** A barefoot caddie boy teaches himself golf with a tree branch and a lost ball; one swing changes how the world sees him.
+A barefoot caddie boy teaches himself golf with a tree branch and a lost ball; one swing changes how the world sees him.
 
-Our entry to **FLUX: In Production**, the Black Forest Labs × Encode Club AI film programme (30 Nov – 13 Dec 2026), on the **TV Series with RTL** track.
+Our entry to **FLUX: In Production**, the Black Forest Labs × Encode Club AI film programme (30 Nov – 13 Dec 2026), on the **Short Films with Nura Studios** track ("Five worlds, ninety seconds"): a 1–2 minute film made with FLUX inside Nura Showcraft. Brief and rules: [`briefs/nura-short-film.md`](briefs/nura-short-film.md).
 
-**FLUX Studio** is a local web app for the whole production: series bible → character keyframes → shot list → FLUX 3 video with native audio → stitched episode.
+**FLUX Studio** is our local production app: story bible → reference sheets → shot list with FLUX prompts → test renders → stitched cut. Under Nura's rules, every image and shot in the submitted film is generated with FLUX inside Showcraft; the Studio is where we write, plan and test prompts.
 
 ## Setup (Windows PowerShell)
 
@@ -66,8 +66,8 @@ Result URLs from the BFL API expire after about 10 minutes; files are downloaded
 | `server/` | Local API (Express) |
 | `src/bfl.js` | BFL client: submit → poll → download |
 | `src/project.js` | Bible, shot lists, renders, ffmpeg stitch |
-| `story/` | `series-bible.json` and `episode-XX/shotlist.json` |
-| `briefs/` | Track brief and rules checklist |
+| `story/` | `series-bible.json` (story bible) and `episode-01/shotlist.json` (the film's 18 shots) |
+| `briefs/` | Nura brief, rules and dates |
 | `assets/brand/` | Key art (main), MUKISA poster, clean FLUX poster, wordmark, thee AGENCY logo, icons |
 | `assets/keyframes/` | Generated stills |
 | `output/` | Renders (git-ignored) |

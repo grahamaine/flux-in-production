@@ -70,17 +70,18 @@ const views = {
     const details = await Promise.all(eps.map((e) => api('/episodes/' + e.episode).catch(() => null)));
     const rendered = details.reduce((n, d) => n + (d ? Object.values(d.renders || {}).filter(Boolean).length : 0), 0);
     const seconds = details.reduce((n, d) => n + (d ? d.shots.reduce((m, s) => m + (Number(s.duration) || 8), 0) : 0), 0);
-    const end = new Date('2026-12-13T23:59:00'), start = new Date('2026-11-30T00:00:00'), now = new Date();
+    const end = new Date('2026-12-11T22:59:00Z'), start = new Date('2026-11-30T00:00:00'), now = new Date();
     const daysLeft = Math.max(0, Math.ceil((end - now) / 864e5));
     const progress = Math.min(100, Math.max(0, ((now - start) / (end - start)) * 100));
     const steps = [
       ['Add your BFL API key to .env', state.status.hasKey],
+      ['Pick the Nura world set and cast in Showcraft', false],
       ['Write the logline and hook', Boolean(bible.logline && bible.hook)],
       ['Add the main characters', bible.characters.length > 0],
-      ['Generate character keyframes', keys.length > 0],
-      ['Plan the pilot shot list', shots >= 3],
+      ['Build character, location and prop reference sheets', keys.length > 0],
+      ['Plan the shot list', shots >= 3],
       ['Render draft shots', rendered > 0],
-      ['Stitch and review the pilot', details.some((d) => d?.cut)],
+      ['Stitch, add sound, write the FLUX workflow note', details.some((d) => d?.cut)],
     ];
     const icon = (d) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true');
       const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d); s.append(p); return s; };
@@ -93,12 +94,12 @@ const views = {
     const recent = state.jobs.slice(0, 5);
     return h('div', { class: 'stack' },
       h('figure', { class: 'keyart rise', style: 'margin:0' },
-        h('img', { src: '/brand/flux-key-art.jpg', alt: 'FLUX In Production — RTL TV Series key art: a young golfer from first swing to trophy. From dreams to stardom.', width: 1536, height: 1024 }),
+        h('img', { src: '/brand/mukisa-key-art.jpg', alt: 'MUKISA — From Dreams… To Stardom: a barefoot boy with a carved branch over his shoulder, a golf course behind the fence.', width: 1672, height: 941 }),
         ),
       h('div', { class: 'head' },
         h('div', {}, h('p', { class: 'eyebrow' }, 'Production dashboard'),
-          h('h1', {}, bible.title ? bible.title : 'Your series, ', bible.title ? null : h('em', {}, 'in production.')),
-          h('p', { class: 'lead' }, 'The series that proves AI-made fiction can win over a mass audience.'))),
+          h('h1', {}, bible.title ? bible.title : 'Your film, ', bible.title ? null : h('em', {}, 'in production.')),
+          h('p', { class: 'lead' }, 'Short Films with Nura Studios · Five worlds, ninety seconds. Made with FLUX in Nura Showcraft.'))),
       h('div', { class: 'cols' },
         h('div', { class: 'stack' },
           h('section', { class: 'hero rise' },
@@ -109,12 +110,12 @@ const views = {
             h('div', { class: 'chips' }, eps.length ? eps.map((e, i) => h('span', { class: 'chip' }, e.title,
               h('span', {}, `${details[i] ? Object.values(details[i].renders || {}).filter(Boolean).length : 0}/${e.shots} rendered`))) : h('span', { class: 'chip' }, 'No episodes yet')),
             h('div', { class: 'meter', title: 'Programme timeline, 30 Nov – 13 Dec' }, h('i', { style: `width:${progress}%` })),
-            h('div', { class: 'foot' }, h('span', {}, 'Programme 30 Nov – 13 Dec 2026'), h('span', {}, `${rendered} ${rendered === 1 ? "clip" : "clips"} rendered · ${keys.length} ${keys.length === 1 ? "keyframe" : "keyframes"}`))),
+            h('div', { class: 'foot' }, h('span', {}, 'Submit by Fri 11 Dec, 23:59 CET · target 1:30, max 2:00'), h('span', {}, `${rendered} ${rendered === 1 ? "clip" : "clips"} rendered · ${keys.length} ${keys.length === 1 ? "keyframe" : "keyframes"}`))),
           h('div', { class: 'quick rise' }, quick.map(([href, label, d]) => h('a', { href }, h('span', { class: 'ic' }, icon(d)), label))),
           h('section', { class: 'tinted' },
             h('div', { class: 'titled' }, h('span', { class: 'ic' }, icon('M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z')), h('h2', {}, 'Logline')),
             bible.logline ? h('p', { style: 'margin:0' }, bible.logline)
-              : h('p', { class: 'muted' }, 'No logline yet. ', h('a', { href: '#bible' }, 'Write it in the series bible.'))),
+              : h('p', { class: 'muted' }, 'No logline yet. ', h('a', { href: '#bible' }, 'Write it in the story bible.'))),
         ),
         h('div', { class: 'stack' },
           h('section', { class: 'card' },
@@ -143,23 +144,23 @@ const views = {
     drawChars();
     const epRows = h('div', { class: 'stack' });
     const drawEps = () => epRows.replaceChildren(...b.episodes.map((e, i) => h('div', { class: 'row' },
-      h('input', { value: e, placeholder: `Episode ${i + 1}: what happens`, oninput: (ev) => { b.episodes[i] = ev.target.value; markDirty(); }, style: 'flex:1' }),
-      h('button', { class: 'icon ghost', 'aria-label': `Remove episode ${i + 1}`, onclick: () => { b.episodes.splice(i, 1); drawEps(); markDirty(); } }, '✕'))));
+      h('input', { value: e, placeholder: `Beat ${i + 1}: what happens`, oninput: (ev) => { b.episodes[i] = ev.target.value; markDirty(); }, style: 'flex:1' }),
+      h('button', { class: 'icon ghost', 'aria-label': `Remove beat ${i + 1}`, onclick: () => { b.episodes.splice(i, 1); drawEps(); markDirty(); } }, '✕'))));
     drawEps();
     return h('div', { class: 'stack' },
-      h('div', { class: 'row spread' }, h('h1', { id: 'title' }, 'Series bible'),
+      h('div', { class: 'row spread' }, h('h1', { id: 'title' }, 'Story bible'),
         h('button', { class: 'primary', onclick: saveBible }, 'Save bible')),
       h('div', { class: 'card fields' },
-        field('Series title', h('input', { value: b.title, oninput: set('title') })),
+        field('Film title', h('input', { value: b.title, oninput: set('title') })),
         field('Genre', h('input', { value: b.genre, placeholder: 'e.g. family drama, crime, comedy', oninput: set('genre') })),
         field('Logline', ta('logline', 2, 'Who, what they want, what stands in the way'), 'full'),
-        field('Why a mass audience comes back for episode 2', ta('hook', 3), 'full'),
-        field('World', ta('world', 3, 'Where and when; locations'), 'full'),
+        field('The idea — why it leaves a mark', ta('hook', 3), 'full'),
+        field('World set, locations and props', ta('world', 3, 'Nura world set, locations, props to lock'), 'full'),
         field('Visual style (copied into shot lists)', ta('style', 2, 'Lens, film look, palette, lighting'), 'full')),
       h('div', { class: 'card stack' }, h('div', { class: 'row spread' }, h('h2', {}, 'Characters'),
         h('button', { onclick: () => { b.characters.push({ name: '', role: '', look: '', voice: '' }); drawChars(); markDirty(); } }, '+ Character')), charRows),
-      h('div', { class: 'card stack' }, h('div', { class: 'row spread' }, h('h2', {}, 'Episode plan'),
-        h('button', { onclick: () => { b.episodes.push(''); drawEps(); markDirty(); } }, '+ Episode')), epRows),
+      h('div', { class: 'card stack' }, h('div', { class: 'row spread' }, h('h2', {}, 'Story beats'),
+        h('button', { onclick: () => { b.episodes.push(''); drawEps(); markDirty(); } }, '+ Beat')), epRows),
     );
   },
 
@@ -208,7 +209,7 @@ const views = {
         field('Resolution', h('select', { onchange: set('resolution') }, ['hd', 'fhd'].map((a) => h('option', { selected: a === L.resolution }, a)))),
         field('Style prefix (added to every shot)', h('textarea', { rows: 2, value: L.style, oninput: set('style') }), 'full'),
         h('div', { class: 'row full' },
-          h('button', { onclick: () => { if (state.bible?.style) { L.style = state.bible.style; markDirty(); render(); } else toast('Set a visual style in the series bible first', true); } }, 'Use style from bible'),
+          h('button', { onclick: () => { if (state.bible?.style) { L.style = state.bible.style; markDirty(); render(); } else toast('Set a visual style in the story bible first', true); } }, 'Use style from bible'),
           h('span', { style: 'color:var(--mute)' }, `${L.shots.length} shots · about ${totalSec}s`))),
       list,
       h('div', { class: 'row' }, h('button', { onclick: () => {

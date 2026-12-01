@@ -1,4 +1,4 @@
-// FLUX Studio: local web app for the series. Run: npm run studio -> http://localhost:3000
+// FLUX Studio: local web app for the film. Run: npm run studio -> http://localhost:3000
 // Binds to 127.0.0.1 only; the BFL key never leaves this machine's server process.
 import express from 'express';
 import { randomUUID } from 'node:crypto';
