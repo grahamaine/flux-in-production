@@ -1,25 +1,100 @@
 {
   "episode": "episode-01",
-  "title": "Pilot (working title)",
+  "title": "Episode 1 — Go On Then",
   "aspect_ratio": "16:9",
   "resolution": "hd",
   "draft": true,
-  "style": "Prestige TV drama, 35mm look, natural light, consistent characters and wardrobe across shots.",
+  "style": "Photoreal cinematic drama, warm Kodachrome-like palette, warm early-morning golden light, soft mist, shallow depth of field, 35mm film texture. Mukisa: slim 11-year-old Ugandan boy, short cropped hair, faded brown shirt with a torn collar, shorts too big for him, bare feet. The Member: man in his 40s, crisp white golf polo and navy trousers, no logos, sunglasses pushed up on his head. The Old Groundskeeper: man in his 60s, grey stubble, green overalls, wide flat cap, metal whistle on a cord. No visible brand logos.",
   "shots": [
     {
-      "id": "cold-open",
+      "id": "01-dawn-fairway",
+      "duration": 6,
+      "prompt": "Wide establishing shot at dawn: an empty golf fairway under drifting mist, low gold sun rising behind trees, dew on the grass. Slow push-in. Sound: morning birds, distant wind, no music."
+    },
+    {
+      "id": "02-under-the-fence",
+      "duration": 5,
+      "prompt": "Low angle along a rusty chain-link fence: Mukisa slips through a gap at the bottom, bare feet landing on wet grass, a carved tree branch in one hand. Handheld, close to the ground. Sound: fence wire rattling softly, birds."
+    },
+    {
+      "id": "03-branch-swing",
+      "duration": 7,
+      "prompt": "Medium shot: Mukisa drops a scuffed golf ball wrapped in old tape onto the grass, plants his bare feet, and swings the tree branch like a club in one smooth, precise motion. The ball rises into the sunrise. Camera tilts up to follow the ball against the gold sky. Sound: a clean thwack, then birds."
+    },
+    {
+      "id": "04-whistle",
+      "duration": 5,
+      "prompt": "In the mist at the edge of the fairway, the Old Groundskeeper raises a metal whistle and blows hard. Cut-in to Mukisa's face, startled, then he sprints away out of frame. Sound: sharp whistle blast, running bare feet."
+    },
+    {
+      "id": "05-carrying-the-bag",
+      "duration": 6,
+      "prompt": "Tracking shot from the side: Mukisa walks behind the Member across a sunny fairway, carrying a leather golf bag almost as big as himself, leaning against its weight. The Member strides ahead without looking back. Sound: clubs clinking in the bag, footsteps."
+    },
+    {
+      "id": "06-tin-can-yard",
       "duration": 8,
-      "prompt": "Establishing shot: replace with the opening image of the pilot. Ambient sound only."
+      "prompt": "A dusty yard beside small caddie houses in warm late-afternoon light. Mukisa uses the carved branch to chip metal bottle caps into an old tin can a few metres away. Each one drops straight in. Locked-off medium shot, then a close-up of the tin. Sound: three clear metallic pings, ping, ping, ping, chickens in the distance."
     },
     {
-      "id": "hero-intro",
-      "duration": 10,
-      "prompt": "Medium shot introducing the lead character. Replace with character description and one line of dialogue in quotes."
+      "id": "07-face-at-fence",
+      "duration": 7,
+      "prompt": "Close-up through a chain-link fence: Mukisa presses his face to the wire, eyes fixed on something. Rack focus past him to children his age in neat golf clothes being coached on a practice range. Sound: a coach's muffled voice, the crack of balls being hit."
     },
     {
-      "id": "inciting-incident",
-      "duration": 10,
-      "prompt": "The moment that kicks off the series. Replace with action and sound cues."
+      "id": "08-hand-over-club",
+      "duration": 6,
+      "prompt": "Bright flat midday light on a tee box. Mukisa carefully lifts a golf driver out of the bag with both hands, studying it with wonder, and holds it out. The Member snatches it from his hands without a word. Medium two-shot. Sound: zip of the bag, a sharp grab."
+    },
+    {
+      "id": "09-bare-feet",
+      "duration": 5,
+      "prompt": "Slow tilt down from Mukisa's quiet face to his bare, dusty feet on the pristine tee grass, next to the Member's polished golf shoes. Flat midday light. Sound: near silence, a distant mower."
+    },
+    {
+      "id": "10-shank",
+      "duration": 6,
+      "prompt": "The Member swings a driver and badly shanks the shot; the ball skids off the fairway into thick rough and stops right at Mukisa's bare feet. The Member exhales in frustration. Wide then medium. Sound: an ugly clunk, grass rustle."
+    },
+    {
+      "id": "11-go-on-then",
+      "duration": 6,
+      "prompt": "Over-the-shoulder shot from behind Mukisa: the Member, half smirking, holds out his club handle-first and says, mockingly, \"Go on then.\" Mukisa looks up at him. Sound: the single line of dialogue, then silence."
+    },
+    {
+      "id": "12-takes-the-club",
+      "duration": 6,
+      "prompt": "Extreme close-up of Mukisa's small hands wrapping around the leather grip of a real golf club for the first time, adjusting his fingers exactly as he holds his branch. Shallow focus. Sound: soft creak of leather, his breath."
+    },
+    {
+      "id": "13-steady",
+      "duration": 6,
+      "prompt": "Close-up on Mukisa's face, calm and focused, eyes on the ball, the same look he has over the tin can. Everything around him falls quiet. Very slow push-in. Sound: all ambience fades to silence."
+    },
+    {
+      "id": "14-the-swing",
+      "duration": 7,
+      "prompt": "Low-angle hero shot: Mukisa, barefoot in the rough, swings the real club in one fluid, perfect motion, mirroring his dawn branch swing; the ball launches high. Slight slow motion at impact. Sound: a pure crack, then thumb piano and strings swell."
+    },
+    {
+      "id": "15-on-the-green",
+      "duration": 7,
+      "prompt": "Wide shot of a sunlit putting green with a red flag: the ball drops onto the green, rolls steadily toward the hole and falls in. Sound: the soft rattle of the ball in the cup, score rising."
+    },
+    {
+      "id": "16-member-freezes",
+      "duration": 5,
+      "prompt": "Medium shot: the Member stands frozen, sunglasses sliding off his head, staring at the green in disbelief. Behind him, out of focus, the Old Groundskeeper leans on his rake. Sound: score holds, birds return."
+    },
+    {
+      "id": "17-groundskeeper-smiles",
+      "duration": 5,
+      "prompt": "Close-up of the Old Groundskeeper at the edge of the course, whistle hanging from his neck: a slow, proud smile spreads across his weathered face. Warm golden backlight. Sound: thumb piano melody."
+    },
+    {
+      "id": "18-final-ping",
+      "duration": 5,
+      "prompt": "Back in the dusty yard at golden hour: a single metal bottle cap drops into the old tin can. Close-up, locked-off. Sound: one clear ping, then silence. Hold on the tin for the title card."
     }
   ]
 }

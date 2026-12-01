@@ -1,10 +1,35 @@
 {
-  "title": "",
-  "logline": "",
-  "hook": "",
-  "genre": "",
-  "world": "",
-  "style": "Prestige TV drama, 35mm look, natural light, consistent characters and wardrobe across shots.",
-  "characters": [],
-  "episodes": []
+  "title": "MUKISA — From Dreams… To Stardom",
+  "logline": "A barefoot caddie boy who has never touched a real golf club teaches himself the game with a tree branch and a lost ball. On the one morning he's allowed to swing, a single shot changes how the world sees him.",
+  "hook": "Talent isn't handed out with membership cards. Mukisa's name means \"luck\" or \"blessing\", yet he has no shoes, no clubs, no coach, and a fence between him and the game. Every episode ends on the next wall he has to get past, so viewers come back to see him climb from the caddie houses to a championship.",
+  "genre": "Sports family drama, underdog story",
+  "world": "A golf course and the caddie houses beside it, split by a chain-link fence. Three core locations: the fairway at dawn (mist, low gold sun), the dusty yard at home, and the fence line between the course and the caddie houses. Recurring props: the carved branch, the taped-up ball, the tin can and bottle caps. The hardship is shown, never explained, and never violent.",
+  "style": "Photoreal cinematic drama, warm Kodachrome-like palette, warm early-morning golden light, soft mist, shallow depth of field, 35mm film texture. Consistent characters and wardrobe in every shot. No visible brand logos. Sound: morning birds, a sparse score of thumb piano and strings.",
+  "characters": [
+    {
+      "name": "Mukisa",
+      "role": "Lead, about 11. Wiry, quick, always running. Never speaks; face and posture carry the story.",
+      "look": "Slim 11-year-old Ugandan boy, short cropped hair, bright eyes; faded brown shirt with a torn collar, shorts too big for him, bare feet; carved tree-branch club over his shoulder like a sword",
+      "voice": "Silent"
+    },
+    {
+      "name": "The Member",
+      "role": "Polished, impatient golfer whose bag Mukisa carries. Not a villain, just someone who doesn't notice him.",
+      "look": "Man in his 40s, crisp white golf polo and navy trousers with no logos, expensive leather golf bag, sunglasses pushed up on his head",
+      "voice": "Dry, impatient. Only line in the pilot: \"Go on then.\""
+    },
+    {
+      "name": "The Old Groundskeeper",
+      "role": "Gruff; chases Mukisa off the course every dawn and secretly watches him play. The quiet emotional turn.",
+      "look": "Man in his 60s, grey stubble, green work overalls, wide flat cap, metal whistle on a cord around his neck, wooden rake",
+      "voice": "Gruff, few words"
+    }
+  ],
+  "episodes": [
+    "Episode 1 — Go On Then (pilot): Mukisa's dawn swings with a branch, his world as a caddie, the Member's taunt, and the one shot that lands on the green.",
+    "Episode 2 — The Groundskeeper: the old man stops chasing him and starts teaching him at dawn, building his first club from scrap.",
+    "Episode 3 — The Fence: Mukisa is turned away from the junior academy trial with no shoes and no fee, while a video of his shot spreads.",
+    "Episode 4 — Borrowed Shoes: his first junior tournament in borrowed shoes and taped clubs, against rivals who have had everything.",
+    "Episode 5 — Stardom: the final round, the caddie houses watching on one phone, the trophy, and the bottle cap that drops into the tin."
+  ]
 }

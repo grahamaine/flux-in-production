@@ -2,6 +2,8 @@
 
 # FLUX: In Production — TV Series with RTL
 
+**MUKISA — From Dreams… To Stardom.** A barefoot caddie boy teaches himself golf with a tree branch and a lost ball; one swing changes how the world sees him.
+
 Our entry to **FLUX: In Production**, the Black Forest Labs × Encode Club AI film programme (30 Nov – 13 Dec 2026), on the **TV Series with RTL** track.
 
 **FLUX Studio** is a local web app for the whole production: series bible → character keyframes → shot list → FLUX 3 video with native audio → stitched episode.
@@ -66,7 +68,7 @@ Result URLs from the BFL API expire after about 10 minutes; files are downloaded
 | `src/project.js` | Bible, shot lists, renders, ffmpeg stitch |
 | `story/` | `series-bible.json` and `episode-XX/shotlist.json` |
 | `briefs/` | Track brief and rules checklist |
-| `assets/brand/` | Key art, FLUX wordmark, thee AGENCY logo, app icon and favicons |
+| `assets/brand/` | Key art (main), MUKISA poster, clean FLUX poster, wordmark, thee AGENCY logo, icons |
 | `assets/keyframes/` | Generated stills |
 | `output/` | Renders (git-ignored) |
 | `.claude/skills/` | Official BFL prompting and API skills |
